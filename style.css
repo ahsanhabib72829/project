@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-paryamry {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* sharyd-style  */
+.bg-lolor {
+    background-color: rgba(255, 144, 14, 0.1);
+}
+.text-color{
+    color: #424242;
+}
+
+.btn{
+background-color: #FF900E;
+padding: 20px 25px;
+border-radius: 8px;
+color:#FFFFFF ;
+border: none;
+font-size: 1.25rem;
+font-weight: 400;
+}
+.header-container{
+  
+}
+.nav-all{
+/* border: 2px solid; */
+ max-width: 1140px;
+    margin: 0 auto;
+}
+.nav-container {
+ 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-items ul {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-items ul li {
+    list-style: none;
+}
+
+.nav-items ul li a {
+    text-decoration: none;
+    color: #424242;
+}
+
+.nav-logo {
+    font-size: 3rem;
+    font-weight: bold;
+}
+.heder-brand-text{
+    max-width: 848px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.heder-brand-text h3{
+    font-size: 4rem;
+    font-weight: bold; 
+    
+}
+.heder-brand-text p{
+/* line-height: 20px; */
+font-size: 1rem;
+}
+
+.heder-barnd img{
+  width: 100%;
+
+}
+
+/* মোবাইল (০–৫৭৬px) */
+@media  (max-width: 576px) {
+  body {
+    background: lightcoral;
+  }
+  .nav-items ul, .nav-container{
+    flex-direction: column;
+  }
+.nav-items ul li {
+    font-size: 30px;
+}
+.nav-items ul{
+    gap: 30px;
+}
+}
+
+/* 🔸 মাঝারি স্ক্রিনে (ট্যাবলেটে) */
+/* @media (min-width: 577px) and (max-width: 992px) {
+  .my-table {
+    font-size: 16px;
+  }
+} */
