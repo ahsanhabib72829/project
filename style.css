@@ -14,6 +14,9 @@
 .text-color{
     color: #424242;
 }
+.text-color-2{
+    color: #727272;
+}
 .text-color-1{
     color: #FF900E;
 }
@@ -88,6 +91,7 @@ font-size: 1rem;
     gap: 70px;
     align-items: center;
     margin-top: 70px;
+    margin-bottom: 70px;
      /* border: 2px solid; */
 }
 .Quick-img{
@@ -114,6 +118,60 @@ font-size: 1rem;
 .extra-b{
     font-weight: bold;
 }
+
+/* love-container  */
+
+.love-container{
+    
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    gap: 54px;
+}
+.love-text{
+    width: 50%;
+}
+.tex-heder h3{
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 21px;
+    border-left: 5px solid #FF900E;
+}
+.love-img{
+    width: 50%;
+}
+.love-img img{
+    width: 100%;
+    height:982px;
+}
+.all-card{
+    gap: 20px;
+}
+.love-card{
+    padding: 30px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+}
+..love-card h5{
+    font-weight: 400;
+}
+#btn-year{
+    font-size: 65px;
+    font-weight: bold;
+}
+.btn-Experience{
+    font-size: 25px;
+    font-weight: 400px;
+}
+.btn-position{
+      /* position: relative;
+  right: 92px;   /* ডানে সরবে */
+  /* top: -77px;    নিচে সরবে */ 
+   transform: translate(-92px, -77px);
+   width: 342px;
+   height: 200px;
+}
+
 /* মোবাইল (০–৫৭৬px) */
 @media  (max-width: 576px) {
   body {
@@ -138,6 +196,22 @@ font-size: 1rem;
 .Quick-text{
     width: 100%;
     text-align: center;
+}
+/* love-container  */
+.love-container{
+    flex-direction: column;
+}
+.love-text{
+    width: 100%;
+}
+.love-img{
+    width: 100%;
+}
+.btn-position{
+transform: translate(0, 0);
+width: 100%;
+height: 150px;
+margin-top: 10px;
 }
 }
 
