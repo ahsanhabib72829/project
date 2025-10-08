@@ -173,8 +173,11 @@
     border-radius: 8px;
 }
 
-..love-card h5 {
+
+.love-card h5 {
     font-weight: 400;
+    font-size: 20px;
+    color: #131313;
 }
 
 #btn-year {
@@ -215,13 +218,13 @@ p {
 
 /* facts-card  */
 .facts-card-all {
-display: grid;
-grid-template-columns: repeat(4, 1fr);
-margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 60px;
 
 }
 
-.facts-card{
+.facts-card {
     border: 1px solid #FF900E;
     border-radius: 8px;
     width: 240px;
@@ -231,37 +234,47 @@ margin-top: 60px;
     align-items: center;
     text-align: center;
 }
-.facts-card-item h5{
+
+.facts-card-item h5 {
     font-size: 3rem;
     font-weight: 400;
 }
-.facts-card-item h5, p{
+
+.facts-card-item h5,
+p {
     margin: 0;
 }
+
 /* footer  */
-footer{
+footer {
     max-width: 1140px;
     margin: 0 auto;
     margin-top: 60px;
 }
-.footer-het{
+
+.footer-het {
     max-width: 542px;
     margin: 0 auto;
     text-align: center;
 }
-.footer-het h4{
+
+.footer-het h4 {
     font-size: 45px;
     font-weight: bold;
 }
-.footer-het h4, p{
+
+.footer-het h4,
+p {
     margin: 20px;
 }
-.footer-logo{
+
+.footer-logo {
     margin-top: 100px;
     display: flex;
     justify-content: space-around;
 }
-.footer-copyright{
+
+.footer-copyright {
     height: 100px;
     background-color: #FFF4E7;
     display: flex;
@@ -269,10 +282,12 @@ footer{
     align-items: center;
     margin-top: 150px;
 }
-.footer-copyright p{
+
+.footer-copyright p {
     max-width: 620px;
-   
+
 }
+
 /* মোবাইল (০–৫৭৬px) */
 @media (max-width: 576px) {
     body {
@@ -311,6 +326,11 @@ footer{
         flex-direction: column;
     }
 
+    .love-card {
+        text-align: justify;
+        padding: 10px;
+    }
+
     .love-text {
         width: 100%;
     }
@@ -319,11 +339,55 @@ footer{
         width: 100%;
     }
 
+    .love-img img {
+        height: auto;
+    }
+
     .btn-position {
         transform: translate(0, 0);
         width: 100%;
         height: 150px;
         margin-top: 10px;
+    }
+
+    /* facts-card-all  */
+    .Facts-taitel {
+        margin-top: 30px;
+    }
+
+    .Facts-taitel h4,
+    p {
+        text-align: center;
+    }
+
+    .Facts-taitel p {}
+
+    .facts-card-all {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .facts-card {
+        width: 100%;
+        /* gap: 10px; */
+    }
+
+    /* footer-logo */
+    .footer-logo {
+        flex-direction: column;
+        gap: 60px;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .footer-logo img {
+        width: 300px;
+        height: auto;
+    }
+
+    .footer-copyright {
+        text-align: center;
     }
 }
 
